@@ -5,10 +5,10 @@
     "url": "https://manuelcasten.github.io/captionation.html#install"
   },
   "studio": {
-    "version": "1.2.0",
-    "notes": "exporta solo una parte (entrada/salida) y trabaja varios videos en pestañas que se guardan",
+    "version": "1.2.1",
+    "notes": "guarda la transcripción como .txt para el Bloc de notas",
     "url": "https://manuelcasten.github.io/studio.html",
-    "exe": "https://github.com/manuelcasten/captionation-studio/releases/download/v1.2.0/Instalador-Captionation-Studio.exe",
-    "sha256": "9fde11c7b8f80632eb9a94c853edb455ff9f3c6d11f2afe6b9ff43699e29174f"
+    "exe": "https://github.com/manuelcasten/captionation-studio/releases/download/v1.2.1/Instalador-Captionation-Studio.exe",
+    "sha256": "059fbe7fcb8c75636cef96fb982a52ecd58a23e9a75f38ccb76079e2556fcfc3"
   }
 }
