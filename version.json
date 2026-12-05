@@ -5,10 +5,10 @@
     "url": "https://manuelcasten.github.io/captionation.html#install"
   },
   "studio": {
-    "version": "1.2.2",
-    "notes": "el .txt de la transcripción ahora trae el código de tiempo de cada oración (para capítulos)",
+    "version": "1.4.0",
+    "notes": "pestaña de animaciones (trazos, elementos, transiciones e imágenes), corte por guion, deshacer/rehacer y zoom del video",
     "url": "https://manuelcasten.github.io/studio.html",
-    "exe": "https://github.com/manuelcasten/captionation-studio/releases/download/v1.2.2/Instalador-Captionation-Studio.exe",
-    "sha256": "c1042b73a0bc5f9bb679770684d5f612ef908702ece115545eeb291bda9c34bc"
+    "exe": "https://github.com/manuelcasten/captionation-studio/releases/download/v1.4.0/Instalador-Captionation-Studio.exe",
+    "sha256": "70eeb83f9a6952f1f581f98c4ad40a4b9cafcd3e4b2c5f57b066284a37f0d49b"
   }
 }
