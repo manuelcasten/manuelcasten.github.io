@@ -1,7 +1,7 @@
 {
   "captionation": {
-    "version": "4.3.0",
-    "notes": "fija tus fuentes, cambia de marca con un clic y pega códigos de color en el nuevo selector",
+    "version": "4.6.0",
+    "notes": "subtítulos rápidos en Premiere (fluidos, sin plantilla) y estilos que ya funcionan en proyectos viejos de After Effects",
     "url": "https://manuelcasten.github.io/captionation.html#install"
   },
   "studio": {
